@@ -1,0 +1,161 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+    color: #222;
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.signup-section {
+    width: 100%;
+    max-width: 700px;
+}
+
+h1 {
+    text-align: center;
+    margin: 0 0 16px;
+    font-size: 48px;
+    font-weight: 500;
+}
+
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.form-row {
+    display: flex;
+    gap: 14px;
+}
+
+.form-row.two-col input {
+    flex: 1;
+}
+
+.form-row:not(.two-col) input {
+    width: 100%;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="password"] {
+    height: 52px;
+    padding: 0 16px;
+    border: 1px solid #cfcfcf;
+    border-radius: 8px;
+    background: #f8f8f8;
+    font-size: 18px;
+}
+
+input::placeholder {
+    color: #8f8f8f;
+}
+
+input:focus {
+    outline: none;
+    border-color: #86b8e7;
+    box-shadow: 0 0 0 2px rgba(134, 184, 231, 0.2);
+}
+
+.agreement-row {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+}
+
+.agree-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 30px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.agreement-row p {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.4;
+    color: #555;
+}
+
+.pill {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    background: #4a97d4;
+    color: #fff;
+    font-size: 15px;
+}
+
+.agreement-row a {
+    color: #4a97d4;
+    text-decoration: none;
+}
+
+.button-row {
+    display: flex;
+    gap: 14px;
+}
+
+.btn {
+    flex: 1;
+    height: 52px;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 34px;
+    cursor: pointer;
+}
+
+.btn-register {
+    background: #3f8ece;
+}
+
+.btn-signin {
+    background: #58b35a;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+@media (max-width: 640px) {
+    h1 {
+        font-size: 36px;
+    }
+
+    .form-row,
+    .button-row,
+    .agreement-row {
+        flex-direction: column;
+    }
+
+    .agree-check {
+        font-size: 24px;
+    }
+
+    .btn {
+        font-size: 28px;
+    }
+}

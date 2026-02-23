@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page">
+        <section class="signup-section" aria-label="Signup form section">
+            <h1>Sign Up</h1>
+
+            <form action="#" method="post" class="signup-form">
+                <div class="form-row two-col">
+                    <label class="sr-only" for="firstName">First Name</label>
+                    <input id="firstName" name="firstName" type="text" placeholder="First Name" required>
+
+                    <label class="sr-only" for="lastName">Last Name</label>
+                    <input id="lastName" name="lastName" type="text" placeholder="Last Name" required>
+                </div>
+
+                <div class="form-row">
+                    <label class="sr-only" for="mobile">Mobile Number</label>
+                    <input id="mobile" name="mobile" type="tel" placeholder="Mobile No." required>
+                </div>
+
+                <div class="form-row">
+                    <label class="sr-only" for="email">Email Address</label>
+                    <input id="email" name="email" type="email" placeholder="Email Address" required>
+                </div>
+
+                <div class="form-row two-col">
+                    <label class="sr-only" for="password">Password</label>
+                    <input id="password" name="password" type="password" placeholder="Password" required>
+
+                    <label class="sr-only" for="confirmPassword">Confirm Password</label>
+                    <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Confirm Password" required>
+                </div>
+
+                <div class="agreement-row">
+                    <label class="agree-check" for="agree">
+                        <input id="agree" name="agree" type="checkbox" required>
+                        <span>I Agree</span>
+                    </label>
+                    <p>
+                        By clicking <span class="pill">Register</span>, you agree to the
+                        <a href="#">Terms and Conditions</a> set out by this site.
+                    </p>
+                </div>
+
+                <div class="button-row">
+                    <button class="btn btn-register" type="submit">Register</button>
+                    <button class="btn btn-signin" type="button">Sign In</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
